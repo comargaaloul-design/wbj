@@ -1,0 +1,200 @@
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-08T16:57:39.882Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-08T16:57:39.969Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-08T16:57:39.971Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-08T16:57:39.973Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-08T16:57:39.981Z"}
+{"level":"info","message":"Loaded 0 scheduled tasks","service":"server-monitor","timestamp":"2025-09-08T16:57:39.983Z"}
+{"level":"info","message":"Client connected: 3LQ4k2lSI4QNsMwEAAAB","service":"server-monitor","timestamp":"2025-09-08T17:08:17.689Z"}
+{"level":"info","message":"Client disconnected: 3LQ4k2lSI4QNsMwEAAAB","service":"server-monitor","timestamp":"2025-09-08T17:08:20.513Z"}
+{"level":"info","message":"Client connected: qPv110b8E2NIqEpVAAAD","service":"server-monitor","timestamp":"2025-09-08T17:08:20.527Z"}
+{"level":"info","message":"Restarting server: siegeasbackend (siegeasbackend)","service":"server-monitor","timestamp":"2025-09-08T17:18:21.439Z"}
+{"level":"error","message":"Failed to restart siegeasbackend: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-08T17:18:26.450Z"}
+{"level":"info","message":"Restarting server: siegeasbackend (siegeasbackend)","service":"server-monitor","timestamp":"2025-09-08T17:20:49.533Z"}
+{"level":"error","message":"Failed to restart siegeasbackend: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-08T17:20:54.543Z"}
+{"level":"info","message":"Client disconnected: qPv110b8E2NIqEpVAAAD","service":"server-monitor","timestamp":"2025-09-09T07:22:21.023Z"}
+{"level":"info","message":"Client connected: 8320G47-o6tXZY1AAAAF","service":"server-monitor","timestamp":"2025-09-09T07:22:21.066Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-09T07:22:53.597Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-09T07:22:58.611Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-09T07:23:17.396Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-09T07:23:22.407Z"}
+{"level":"info","message":"Client disconnected: 8320G47-o6tXZY1AAAAF","service":"server-monitor","timestamp":"2025-09-09T07:23:33.262Z"}
+{"level":"info","message":"Client connected: 2NEQ5OwrYv4iXshtAAAH","service":"server-monitor","timestamp":"2025-09-09T07:23:33.307Z"}
+{"level":"info","message":"Client disconnected: 2NEQ5OwrYv4iXshtAAAH","service":"server-monitor","timestamp":"2025-09-09T07:23:33.980Z"}
+{"level":"info","message":"Client connected: Q_-JjKRh7hCjklSoAAAJ","service":"server-monitor","timestamp":"2025-09-09T07:23:34.024Z"}
+{"level":"info","message":"Client disconnected: Q_-JjKRh7hCjklSoAAAJ","service":"server-monitor","timestamp":"2025-09-09T07:23:36.544Z"}
+{"level":"info","message":"Client connected: oQh_fuVay-Y_1apeAAAL","service":"server-monitor","timestamp":"2025-09-09T07:23:36.596Z"}
+{"level":"info","message":"Client disconnected: oQh_fuVay-Y_1apeAAAL","service":"server-monitor","timestamp":"2025-09-09T07:23:37.170Z"}
+{"level":"info","message":"Client connected: coTOc2pZt6bSnn_dAAAN","service":"server-monitor","timestamp":"2025-09-09T07:23:37.219Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-09T07:23:48.421Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-09T07:23:53.432Z"}
+{"level":"info","message":"Client disconnected: coTOc2pZt6bSnn_dAAAN","service":"server-monitor","timestamp":"2025-09-09T07:24:02.871Z"}
+{"level":"info","message":"Restarting server: siegedbc (siegedbc)","service":"server-monitor","timestamp":"2025-09-09T16:25:33.072Z"}
+{"level":"error","message":"Failed to restart siegedbc: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-09T16:25:38.086Z"}
+{"level":"info","message":"Client connected: lRuXm4BiD_zNstaFAAAP","service":"server-monitor","timestamp":"2025-09-16T07:59:13.392Z"}
+{"level":"info","message":"Client disconnected: lRuXm4BiD_zNstaFAAAP","service":"server-monitor","timestamp":"2025-09-16T08:13:57.116Z"}
+{"level":"info","message":"Client connected: o3DgK2Yg7-F78x2cAAAR","service":"server-monitor","timestamp":"2025-09-16T08:13:57.160Z"}
+{"level":"info","message":"Client disconnected: o3DgK2Yg7-F78x2cAAAR","service":"server-monitor","timestamp":"2025-09-16T12:51:25.165Z"}
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-17T09:08:18.748Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-17T09:08:18.812Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-17T09:08:18.814Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-17T09:08:18.815Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-17T09:08:18.822Z"}
+{"level":"info","message":"Loaded 0 scheduled tasks","service":"server-monitor","timestamp":"2025-09-17T09:08:18.828Z"}
+{"level":"info","message":"Client connected: 4lW0XGvTP9XZN8uIAAAB","service":"server-monitor","timestamp":"2025-09-17T09:10:22.542Z"}
+{"level":"info","message":"Client disconnected: 4lW0XGvTP9XZN8uIAAAB","service":"server-monitor","timestamp":"2025-09-17T09:10:28.132Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-17T09:15:39.930Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-17T09:15:44.941Z"}
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-17T15:28:28.238Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-17T15:28:28.294Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-17T15:28:28.296Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-17T15:28:28.297Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-17T15:28:28.304Z"}
+{"level":"warn","message":"Task 3 is scheduled in the past, skipping","service":"server-monitor","timestamp":"2025-09-17T15:28:28.312Z"}
+{"level":"info","message":"Loaded 1 scheduled tasks","service":"server-monitor","timestamp":"2025-09-17T15:28:28.335Z"}
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-17T15:37:31.693Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-17T15:37:31.745Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-17T15:37:31.747Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-17T15:37:31.748Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-17T15:37:31.756Z"}
+{"level":"info","message":"Loaded 0 scheduled tasks","service":"server-monitor","timestamp":"2025-09-17T15:37:31.761Z"}
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-17T15:50:34.435Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-17T15:50:34.500Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-17T15:50:34.502Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-17T15:50:34.503Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-17T15:50:34.511Z"}
+{"level":"info","message":"Loaded 0 scheduled tasks","service":"server-monitor","timestamp":"2025-09-17T15:50:34.516Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-17T15:52:14.702Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-17T15:52:19.717Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-17T15:54:22.534Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-17T15:54:27.544Z"}
+{"level":"info","message":"Client connected: etVccDhoPT5Xpz5kAAAB","service":"server-monitor","timestamp":"2025-09-17T15:57:10.259Z"}
+{"level":"info","message":"Client disconnected: etVccDhoPT5Xpz5kAAAB","service":"server-monitor","timestamp":"2025-09-17T15:57:11.130Z"}
+{"level":"info","message":"Client connected: _Q7M4Un5dSEknPTUAAAD","service":"server-monitor","timestamp":"2025-09-17T15:57:11.197Z"}
+{"level":"info","message":"Client disconnected: _Q7M4Un5dSEknPTUAAAD","service":"server-monitor","timestamp":"2025-09-17T15:57:11.804Z"}
+{"level":"info","message":"Client connected: 6n7Ula_r7gtd7FA9AAAF","service":"server-monitor","timestamp":"2025-09-17T15:57:11.842Z"}
+{"level":"info","message":"Client disconnected: 6n7Ula_r7gtd7FA9AAAF","service":"server-monitor","timestamp":"2025-09-17T15:57:11.981Z"}
+{"level":"info","message":"Client connected: mC2qMp-T6P1_32JLAAAH","service":"server-monitor","timestamp":"2025-09-17T15:57:12.021Z"}
+{"level":"info","message":"Client disconnected: mC2qMp-T6P1_32JLAAAH","service":"server-monitor","timestamp":"2025-09-17T15:57:12.634Z"}
+{"level":"info","message":"Client connected: uoCxCnPsUuekfdEuAAAJ","service":"server-monitor","timestamp":"2025-09-17T15:57:12.677Z"}
+{"level":"info","message":"Client disconnected: uoCxCnPsUuekfdEuAAAJ","service":"server-monitor","timestamp":"2025-09-17T15:57:14.980Z"}
+{"level":"info","message":"Client connected: Wj7FtpNWQwjgG7b4AAAL","service":"server-monitor","timestamp":"2025-09-17T15:57:15.036Z"}
+{"level":"info","message":"Client disconnected: Wj7FtpNWQwjgG7b4AAAL","service":"server-monitor","timestamp":"2025-09-17T16:47:58.663Z"}
+{"level":"info","message":"Client connected: IWLU5Acy2S2GYeebAAAN","service":"server-monitor","timestamp":"2025-09-17T16:47:58.693Z"}
+{"level":"info","message":"Client disconnected: IWLU5Acy2S2GYeebAAAN","service":"server-monitor","timestamp":"2025-09-17T16:48:21.341Z"}
+{"level":"info","message":"Client connected: 8cQN_5M7lpazXvikAAAP","service":"server-monitor","timestamp":"2025-09-17T16:48:21.376Z"}
+{"level":"info","message":"Client disconnected: 8cQN_5M7lpazXvikAAAP","service":"server-monitor","timestamp":"2025-09-17T16:49:08.574Z"}
+{"level":"info","message":"Client connected: -pLpzyNu1VYo1OF_AAAR","service":"server-monitor","timestamp":"2025-09-17T16:49:08.599Z"}
+{"level":"info","message":"Client disconnected: -pLpzyNu1VYo1OF_AAAR","service":"server-monitor","timestamp":"2025-09-17T16:49:59.434Z"}
+{"level":"info","message":"Client connected: C41-aTCpV3VW2riUAAAT","service":"server-monitor","timestamp":"2025-09-17T16:49:59.458Z"}
+{"level":"info","message":"Client disconnected: C41-aTCpV3VW2riUAAAT","service":"server-monitor","timestamp":"2025-09-17T16:50:02.121Z"}
+{"level":"info","message":"Client connected: bp7g43oaU1EPYe9yAAAV","service":"server-monitor","timestamp":"2025-09-17T16:50:02.146Z"}
+{"level":"info","message":"Client disconnected: bp7g43oaU1EPYe9yAAAV","service":"server-monitor","timestamp":"2025-09-17T16:52:26.565Z"}
+{"level":"info","message":"Client connected: rttfTHm6SndSrNDYAAAX","service":"server-monitor","timestamp":"2025-09-19T13:04:58.412Z"}
+{"level":"info","message":"Client disconnected: rttfTHm6SndSrNDYAAAX","service":"server-monitor","timestamp":"2025-09-19T13:06:58.404Z"}
+{"level":"info","message":"Client connected: s65oVaZjiTso7XIkAAAZ","service":"server-monitor","timestamp":"2025-09-19T13:06:58.417Z"}
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-23T10:29:09.470Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-23T10:29:09.507Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-23T10:29:09.509Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-23T10:29:09.510Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-23T10:29:09.517Z"}
+{"level":"info","message":"Loaded 0 scheduled tasks","service":"server-monitor","timestamp":"2025-09-23T10:29:09.523Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-23T10:44:57.866Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-23T10:45:02.877Z"}
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-23T10:57:11.612Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-23T10:57:11.648Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-23T10:57:11.650Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-23T10:57:11.652Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-23T10:57:11.660Z"}
+{"level":"info","message":"Loaded 0 scheduled tasks","service":"server-monitor","timestamp":"2025-09-23T10:57:11.661Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-23T10:57:34.925Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-23T10:57:39.938Z"}
+{"level":"info","message":"Client connected: GHriq1IoteOuRZUkAAAB","service":"server-monitor","timestamp":"2025-09-23T10:58:57.046Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-23T10:59:00.481Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-23T10:59:05.493Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-23T10:59:20.050Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-23T10:59:25.062Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-23T11:02:45.606Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-23T11:02:50.616Z"}
+{"level":"info","message":"Client disconnected: GHriq1IoteOuRZUkAAAB","service":"server-monitor","timestamp":"2025-09-23T12:52:04.111Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-23T12:52:58.773Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-23T12:53:03.780Z"}
+{"level":"info","message":"Client connected: y6BNQsDHjuWHI8CzAAAD","service":"server-monitor","timestamp":"2025-09-23T12:53:33.674Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-23T12:53:36.908Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-23T12:53:41.917Z"}
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-23T13:00:07.689Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-23T13:00:07.726Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-23T13:00:07.728Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-23T13:00:07.730Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-23T13:00:07.737Z"}
+{"level":"info","message":"Loaded 0 scheduled tasks","service":"server-monitor","timestamp":"2025-09-23T13:00:07.739Z"}
+{"level":"info","message":"Client connected: 6yOx_n5sdYuHYE7_AAAB","service":"server-monitor","timestamp":"2025-09-23T13:00:07.955Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-23T13:00:39.477Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-23T13:00:44.489Z"}
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-23T13:50:14.348Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-23T13:50:14.398Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-23T13:50:14.400Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-23T13:50:14.402Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-23T13:50:14.408Z"}
+{"level":"info","message":"Loaded 0 scheduled tasks","service":"server-monitor","timestamp":"2025-09-23T13:50:14.413Z"}
+{"level":"info","message":"Client connected: uUwDqwl19R-_v3X4AAAB","service":"server-monitor","timestamp":"2025-09-23T13:50:14.467Z"}
+{"level":"info","message":"Client connected: h58s3wLtT4hpymY8AAAD","service":"server-monitor","timestamp":"2025-09-23T13:50:43.845Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale (SiegeAssurnetDigitale)","service":"server-monitor","timestamp":"2025-09-23T14:01:29.440Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale: Server is not reachable","service":"server-monitor","stack":"Error: Server is not reachable\n    at executeRestart (/app/services/restartService.js:26:17)","timestamp":"2025-09-23T14:01:34.453Z"}
+{"level":"info","message":"Client disconnected: h58s3wLtT4hpymY8AAAD","service":"server-monitor","timestamp":"2025-09-23T14:07:36.027Z"}
+{"level":"info","message":"Client connected: 4SGjNh4h3W-P35BbAAAF","service":"server-monitor","timestamp":"2025-09-23T14:07:36.070Z"}
+{"level":"info","message":"Client disconnected: 4SGjNh4h3W-P35BbAAAF","service":"server-monitor","timestamp":"2025-09-23T14:07:50.960Z"}
+{"level":"info","message":"Restarting server: SiegeAssurnetDigitale.comar.int (SiegeAssurnetDigitale.comar.int)","service":"server-monitor","timestamp":"2025-09-23T14:08:31.436Z"}
+{"level":"error","message":"Failed to restart SiegeAssurnetDigitale.comar.int: hostfile_replace_entries: mkstemp: Read-only file system\r\nupdate_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: Read-only file system\r\nConnection to 172.30.7.89 closed by remote host.\r\n","service":"server-monitor","stack":"Error: hostfile_replace_entries: mkstemp: Read-only file system\r\nupdate_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: Read-only file system\r\nConnection to 172.30.7.89 closed by remote host.\r\n\n    at ChildProcess.<anonymous> (/app/services/restartService.js:130:16)\n    at ChildProcess.emit (node:events:517:28)\n    at maybeClose (node:internal/child_process:1098:16)\n    at ChildProcess._handle.onexit (node:internal/child_process:303:5)","timestamp":"2025-09-23T14:08:31.863Z"}
+{"code":"ESOCKET","command":"CONN","errno":-104,"level":"error","message":"Failed to send alert email: read ECONNRESET","service":"server-monitor","stack":"Error: read ECONNRESET\n    at TLSWrap.onStreamRead (node:internal/stream_base_commons:217:20)","syscall":"read","timestamp":"2025-09-23T14:09:14.731Z"}
+{"level":"info","message":"Client connected: kFjmNYEucawHo63IAAAH","service":"server-monitor","timestamp":"2025-09-23T14:14:05.381Z"}
+{"level":"info","message":"Client disconnected: kFjmNYEucawHo63IAAAH","service":"server-monitor","timestamp":"2025-09-23T14:14:27.204Z"}
+{"level":"info","message":"Client connected: elJAR5Pm7pHGzFJoAAAJ","service":"server-monitor","timestamp":"2025-09-23T14:14:27.225Z"}
+{"level":"info","message":"Client disconnected: elJAR5Pm7pHGzFJoAAAJ","service":"server-monitor","timestamp":"2025-09-23T14:14:31.769Z"}
+{"level":"info","message":"Client connected: JJVcqxSISA1jA1yeAAAL","service":"server-monitor","timestamp":"2025-09-23T14:14:31.791Z"}
+{"code":"ESOCKET","command":"CONN","errno":-104,"level":"error","message":"Failed to send alert email: read ECONNRESET","service":"server-monitor","stack":"Error: read ECONNRESET\n    at TLSWrap.onStreamRead (node:internal/stream_base_commons:217:20)","syscall":"read","timestamp":"2025-09-23T14:18:14.701Z"}
+{"level":"info","message":"Client disconnected: JJVcqxSISA1jA1yeAAAL","service":"server-monitor","timestamp":"2025-09-23T14:23:52.071Z"}
+{"level":"info","message":"Client connected: gWAUN2x_s8qzwOu0AAAN","service":"server-monitor","timestamp":"2025-09-23T14:23:52.112Z"}
+{"level":"info","message":"Client disconnected: gWAUN2x_s8qzwOu0AAAN","service":"server-monitor","timestamp":"2025-09-23T14:23:55.467Z"}
+{"level":"info","message":"Client connected: wS0z_P8mlPsNrDz4AAAP","service":"server-monitor","timestamp":"2025-09-23T14:23:55.487Z"}
+{"level":"info","message":"Client disconnected: wS0z_P8mlPsNrDz4AAAP","service":"server-monitor","timestamp":"2025-09-23T14:23:56.215Z"}
+{"level":"info","message":"Client connected: Vw4vLWuVzgszn9bBAAAR","service":"server-monitor","timestamp":"2025-09-23T14:23:56.240Z"}
+{"level":"info","message":"Client disconnected: Vw4vLWuVzgszn9bBAAAR","service":"server-monitor","timestamp":"2025-09-23T14:23:56.792Z"}
+{"level":"info","message":"Client connected: hqnhCv7b0HYegKFIAAAT","service":"server-monitor","timestamp":"2025-09-23T14:23:56.811Z"}
+{"level":"info","message":"Client disconnected: hqnhCv7b0HYegKFIAAAT","service":"server-monitor","timestamp":"2025-09-23T14:23:57.505Z"}
+{"level":"info","message":"Client connected: zMr2OGdfaxqzVKncAAAV","service":"server-monitor","timestamp":"2025-09-23T14:23:57.525Z"}
+{"level":"info","message":"Client disconnected: zMr2OGdfaxqzVKncAAAV","service":"server-monitor","timestamp":"2025-09-23T14:24:00.699Z"}
+{"level":"info","message":"Client connected: XmTzWTs21wzQra0_AAAX","service":"server-monitor","timestamp":"2025-09-23T14:24:00.722Z"}
+{"level":"info","message":"Client disconnected: XmTzWTs21wzQra0_AAAX","service":"server-monitor","timestamp":"2025-09-23T14:24:18.747Z"}
+{"level":"info","message":"Client connected: LTJmQ-VlqVWJdGQwAAAZ","service":"server-monitor","timestamp":"2025-09-23T14:24:18.767Z"}
+{"level":"info","message":"Client disconnected: LTJmQ-VlqVWJdGQwAAAZ","service":"server-monitor","timestamp":"2025-09-23T14:42:20.020Z"}
+{"level":"info","message":"Client connected: UY7S2Hq6WT7NlKupAAAb","service":"server-monitor","timestamp":"2025-09-23T14:42:20.056Z"}
+{"code":"ESOCKET","command":"CONN","errno":-104,"level":"error","message":"Failed to send alert email: read ECONNRESET","service":"server-monitor","stack":"Error: read ECONNRESET\n    at TLSWrap.onStreamRead (node:internal/stream_base_commons:217:20)","syscall":"read","timestamp":"2025-09-23T15:25:15.113Z"}
+{"level":"info","message":"Client disconnected: uUwDqwl19R-_v3X4AAAB","service":"server-monitor","timestamp":"2025-09-23T16:34:39.924Z"}
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-24T07:30:38.161Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-24T07:30:38.251Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-24T07:30:38.253Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-24T07:30:38.255Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-24T07:30:38.262Z"}
+{"level":"info","message":"Loaded 0 scheduled tasks","service":"server-monitor","timestamp":"2025-09-24T07:30:38.265Z"}
+{"level":"info","message":"Client connected: ZEHF3GoVYQFIRro3AAAB","service":"server-monitor","timestamp":"2025-09-24T07:30:38.969Z"}
+{"level":"info","message":"Client disconnected: ZEHF3GoVYQFIRro3AAAB","service":"server-monitor","timestamp":"2025-09-24T07:30:40.211Z"}
+{"level":"info","message":"Client connected: XKzAIxfr_YdDXiekAAAD","service":"server-monitor","timestamp":"2025-09-24T07:30:40.273Z"}
+{"level":"info","message":"Client disconnected: XKzAIxfr_YdDXiekAAAD","service":"server-monitor","timestamp":"2025-09-24T07:30:40.833Z"}
+{"level":"info","message":"Client connected: h-8dRVGgKlhYFpdjAAAF","service":"server-monitor","timestamp":"2025-09-24T07:30:40.858Z"}
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-24T07:37:41.887Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-24T07:37:41.929Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-24T07:37:41.931Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-24T07:37:41.932Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-24T07:37:41.941Z"}
+{"level":"info","message":"Loaded 0 scheduled tasks","service":"server-monitor","timestamp":"2025-09-24T07:37:41.943Z"}
+{"level":"info","message":"Client connected: 01OTUrbfZ6D8SIEeAAAB","service":"server-monitor","timestamp":"2025-09-24T07:37:46.550Z"}
+{"level":"info","message":"Client disconnected: 01OTUrbfZ6D8SIEeAAAB","service":"server-monitor","timestamp":"2025-09-24T07:38:59.643Z"}
+{"level":"info","message":"Client connected: iMDa1bNPEw91G97WAAAD","service":"server-monitor","timestamp":"2025-09-24T12:22:43.905Z"}
+{"level":"error","message":"Monitoring error: getaddrinfo EAI_AGAIN database","name":"SequelizeConnectionError","original":{"code":"EAI_AGAIN","errno":-3001,"hostname":"database","syscall":"getaddrinfo"},"parent":{"code":"EAI_AGAIN","errno":-3001,"hostname":"database","syscall":"getaddrinfo"},"service":"server-monitor","stack":"SequelizeConnectionError: getaddrinfo EAI_AGAIN database\n    at Client._connectionCallback (/app/node_modules/sequelize/lib/dialects/postgres/connection-manager.js:145:24)\n    at Client._handleErrorWhileConnecting (/app/node_modules/pg/lib/client.js:336:19)\n    at Client._handleErrorEvent (/app/node_modules/pg/lib/client.js:346:19)\n    at Connection.emit (node:events:517:28)\n    at Socket.reportStreamError (/app/node_modules/pg/lib/connection.js:57:12)\n    at Socket.emit (node:events:517:28)\n    at emitErrorNT (node:internal/streams/destroy:151:8)\n    at emitErrorCloseNT (node:internal/streams/destroy:116:3)\n    at process.processTicksAndRejections (node:internal/process/task_queues:82:21)","timestamp":"2025-09-24T12:40:52.595Z"}
+{"level":"info","message":"Database connection established successfully.","service":"server-monitor","timestamp":"2025-09-24T12:58:28.252Z"}
+{"level":"info","message":"Database models synchronized.","service":"server-monitor","timestamp":"2025-09-24T12:58:28.312Z"}
+{"level":"info","message":"Scheduler service initialized","service":"server-monitor","timestamp":"2025-09-24T12:58:28.314Z"}
+{"level":"info","message":"Starting server monitoring service","service":"server-monitor","timestamp":"2025-09-24T12:58:28.316Z"}
+{"level":"info","message":"Server running on port 5000","service":"server-monitor","timestamp":"2025-09-24T12:58:28.324Z"}
+{"level":"info","message":"Loaded 0 scheduled tasks","service":"server-monitor","timestamp":"2025-09-24T12:58:28.326Z"}
+{"level":"info","message":"Client connected: tW_HRtFRl4zbKdXzAAAB","service":"server-monitor","timestamp":"2025-09-24T12:58:28.557Z"}
